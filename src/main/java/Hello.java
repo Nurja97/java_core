@@ -1,8 +1,13 @@
 import java.util.Scanner;
+import  java.util.ArrayList;
+
 
 
 public class Hello {
     public static void main(String[] args) {
+
+        //***********Lesson_4****************
+
 /*        int age = 19;
         boolean hasTicket = true;
 
@@ -71,7 +76,7 @@ public class Hello {
         } else System.out.println("гггг");*/
 
 
-        Scanner scanner = new Scanner(System.in);
+/*        Scanner scanner = new Scanner(System.in);
         System.out.println("Введите число a: ");
         int a  =  Integer.parseInt(scanner.nextLine());
         System.out.println("Введите число b: ");
@@ -87,6 +92,13 @@ public class Hello {
             System.out.println("Max c");
         } else {
             System.out.println("All ");
+        }*/
+
+
+
+
+
+            }
         }
-    }
-}
+
+

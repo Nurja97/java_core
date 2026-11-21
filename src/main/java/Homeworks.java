@@ -169,25 +169,55 @@ public class Homeworks {
 
         //3.
         //Scanner scanner = new Scanner(System.in);
-        System.out.println("Введите первое число: ");
-        double a = scanner.nextDouble();
+//        System.out.println("Введите первое число: ");
+//        double a = scanner.nextDouble();
+//
+//        System.out.println("Введите второе число: ");
+//        double b = scanner.nextDouble();
+//
+//        System.out.println("Введите операцию (+, -, *, /): ");
+//        String c = scanner.next();
+//
+//        if ( c.equals("/")) {
+//            if (a == 0 || b == 0) {
+//                System.out.println("Ошибка: число не должно быть равно 0");
+//            } else  System.out.println("Результат: " + (a / b));
+//        } else if (c.equals("*")){
+//            System.out.println("Результат: " + (a * b));
+//        } else if ( c.equals("+")) {
+//            System.out.print("Результат: " + (a + b));
+//        } else if (c.equals("-")){
+//            System.out.println("Результат: " + (a - b));
+//        }
 
-        System.out.println("Введите второе число: ");
-        double b = scanner.nextDouble();
 
-        System.out.println("Введите операцию (+, -, *, /): ");
-        String c = scanner.next();
 
-        if ( c.equals("/")) {
-            if (a == 0 || b == 0) {
-                System.out.println("Ошибка: число не должно быть равно 0");
-            } else  System.out.println("Результат: " + (a / b));
-        } else if (c.equals("*")){
-            System.out.println("Результат: " + (a * b));
-        } else if ( c.equals("+")) {
-            System.out.print("Результат: " + (a + b));
-        } else if (c.equals("-")){
-            System.out.println("Результат: " + (a - b));
+        //Lesson_6_for_while_do************
+
+        //1.
+
+        Scanner sc = new Scanner(System.in);
+
+        int count = 0;
+        int sum = 0;
+        int avg = 0;
+
+        while (true) {
+            System.out.println("Введите число (0-выход): ");
+            int n = sc.nextInt();
+
+            if (n == 0) {
+                break;
+            }
+
+            count++;
+            sum += n;
+        }
+
+        if (count > 0) {
+            System.out.println("Среднее число: " + sum / count);
+            System.out.println("Сумма: " + sum);
+            System.out.println("Кол-во: " + count);
         }
 
     }
