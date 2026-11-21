@@ -1,5 +1,7 @@
 import java.util.Scanner;
 import java.util.Locale;
+import java.util.Random;
+
 
 
 
@@ -196,6 +198,7 @@ public class Homeworks {
 
         //1.
 
+/*
         Scanner sc = new Scanner(System.in);
 
         int count = 0;
@@ -219,6 +222,34 @@ public class Homeworks {
             System.out.println("Сумма: " + sum);
             System.out.println("Кол-во: " + count);
         }
+*/
 
+
+        //2.
+
+        Scanner sc = new Scanner(System.in);
+        Random rand = new Random();
+
+        int num = rand.nextInt(100) + 1;
+        int user;
+        int count =0;
+
+        System.out.println("Угадайте число от 1 до 100!");
+
+        do {
+            System.out.println("Введите число: ");
+            user = sc.nextInt();
+            count ++;
+
+            if (user > num) {
+                System.out.println("меньше!");
+            } else if (user < num) {
+                System.out.println("больше!");
+            } else {
+                System.out.println("Угадали!");
+            }
+        }  while (user != num);
+
+        System.out.println("Кол-во попыток: " + count);
     }
 }
