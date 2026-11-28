@@ -333,6 +333,8 @@ static int sum_m(int[] arr) {
 
     //Lesson_9_StringBuilder************
 
+
+        //1.
         Scanner sc = new Scanner(System.in);
 
         // String fio
@@ -356,5 +358,52 @@ static int sum_m(int[] arr) {
         System.out.println();
         System.out.println("ФИО: " + surname + " " + firstName.charAt(0) + "." + patronymic.charAt(0) + ".");
         System.out.println("Длина фамилии: " + surname.length());
+
+
+
+
+        //2.
+        //Scanner sc = new Scanner(System.in);
+
+        System.out.println("Введите предложение: ");
+        String sentence = sc.nextLine();
+
+        //Я изучаю язык программирования
+        System.out.println(sentence);
+        System.out.println(sentence.trim().replaceAll(" ", ""));
+        String[] words = sentence.split(" ");
+
+        int count = 0;
+        String s = sentence.trim().replaceAll(" ", "");
+        for (int i = 0; i < s.length(); i++) {
+            if ("аеёиоуыэюя".indexOf(s.charAt(i)) >= 0) count++;
+        }
+        System.out.println(count);
+
+
+        String longest = words[0];
+        String shortest = words[0];
+        for (String w : words) {
+            if (w.length() > longest.length()) {
+                longest = w;
+            }
+            if (w.length() < shortest.length()) {
+                shortest = w;
+            }
+
+        }
+        System.out.println(longest);
+        System.out.println(shortest);
+
+
+        //Результат:
+        System.out.println();
+        System.out.println();
+        System.out.println();
+        System.out.println("Количество слов: " + words.length);
+        System.out.println("Количество символов без пробелов: " + sentence.trim().replaceAll(" ", "").length());
+        System.out.println("Количество гласных: " + count);
+        System.out.println("Самое длинное слово: " + longest);
+        System.out.println("Самое короткое слово: " + shortest);
     }
 }
