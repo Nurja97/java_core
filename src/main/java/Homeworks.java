@@ -6,6 +6,57 @@ import java.util.Random;
 
 
 public class Homeworks {
+
+
+// 1. Сумма
+static int sum_m(int[] arr) {
+    int result = 0;
+
+    for (int num : arr) {
+        result += num;
+    }
+    return result;
+}
+
+
+// 2. Среднее
+        static double avg_m(int[] arr) {
+            if (arr.length == 0) {
+                return 0;
+            }
+            return (double) sum_m(arr) / arr.length;
+        }
+
+        // 3. Min число
+        static int min_m(int[] arr) {
+            if (arr.length == 0) {
+                System.out.println("Массив пуст");
+            }
+            int min = arr[0];
+            for (int i = 0; i < arr.length; i++) {
+                if (arr[i] < min)
+                    min = arr[i];
+            }
+            ///  System.out.println("Minimal: " + min);
+            return min;
+        }
+
+
+        // 4. Проверка наличия элемента
+        static boolean contains_m(int[] arr, int target) {
+            for (int num : arr) {
+                if (num == target) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+
+
+
+
+
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in).useLocale(Locale.US);
 
@@ -226,6 +277,7 @@ public class Homeworks {
 
 
         //2.
+/*
 
         Scanner sc = new Scanner(System.in);
         Random rand = new Random();
@@ -251,5 +303,58 @@ public class Homeworks {
         }  while (user != num);
 
         System.out.println("Кол-во попыток: " + count);
+*/
+
+
+
+
+
+
+        //Lesson_8_methods************
+
+        //1.
+
+        int[] arr = {10, 88, 7, 11, 50};
+
+        System.out.println("Сумма: " + sum_m(arr));
+
+        System.out.println("Среднее: " + avg_m(arr));
+
+        System.out.println("Минимальное число: " + min_m(arr));
+
+        System.out.println("Содержит число: " + contains_m(arr, 11));
+
+        //2.
+
+
+
+
+
+
+    //Lesson_9_StringBuilder************
+
+        Scanner sc = new Scanner(System.in);
+
+        // String fio
+        System.out.println("Введите ФИО: ");
+        String fio = sc.nextLine();
+        //String fio = "Иванов Сергей Александрович";
+
+        System.out.println(fio);
+        System.out.println(fio.trim());
+
+        String[] name = fio.split(" ");
+        //System.out.println(name[0].toUpperCase());
+        String surname = name[0].toUpperCase();
+        String firstName = name[1];
+        String patronymic = name[2];
+
+        //System.out.println(firstName.charAt(0));
+        //System.out.println(patronymic.charAt(0));
+
+//Результат:
+        System.out.println();
+        System.out.println("ФИО: " + surname + " " + firstName.charAt(0) + "." + patronymic.charAt(0) + ".");
+        System.out.println("Длина фамилии: " + surname.length());
     }
 }
